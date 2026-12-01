@@ -2491,7 +2491,7 @@
 {"path":"fr/trouver-emploi-glaris/recherche-chef-de-partie-a-la-carte-a-80/","hash":"efdedd0dc8fb2356466d472afe1730cc7929339862a2356ecf79a9d90025d0d4"}
 {"path":"fr/trouver-emploi-glaris/recherche-chef-efz-80-salary-switzerland/","hash":"2fe67968920519ed3f3357d3ebc7c91e681e7ef57aeae48d4146fa50f6a4a4b9"}
 {"path":"fr/trouver-emploi-glaris/recherche-chef-efz-80/","hash":"9a3bdf36b886e54ba77ce4b806c399222b109066056299a1146c6984b5df44c5"}
-{"path":"fr/trouver-emploi-glaris/recherche-chef-koch-efz-80/","hash":"0006964ad2f6754b048c33a8d37ebf8a8bea0c2b52e639a9ae79b75ff13f637b"}
+{"path":"fr/trouver-emploi-glaris/recherche-chef-koch-efz-80/","hash":"95bb17c43ab5f7819731816acf770a7b4a3d76092961539ded529cf0e79ae5c4"}
 {"path":"fr/trouver-emploi-glaris/recherche-chef-koch-efz-a-80-ticino/","hash":"b8b737fbe821b82541dd369560bd81c7c5d7a4813c9f08a36f581806f6d28c09"}
 {"path":"fr/trouver-emploi-glaris/recherche-chef-koch-efz-a-80/","hash":"772c7ea28862598e60b7753ec83d6a24386d381722ef6d1e041d6d3ecdbb53fd"}
 {"path":"fr/trouver-emploi-glaris/recherche-clientele-glarus/","hash":"d701e09c8c77f1b07929503e7b306f26e3f6ebf5c045ff403e8d17cb23c23051"}
@@ -2521,6 +2521,7 @@
 {"path":"fr/trouver-emploi-glaris/recherche-diplome-glarus/","hash":"5ffa69379bd772893c96f81dac3503062caf79ab667217b8bafe9b3e8d04206e"}
 {"path":"fr/trouver-emploi-glaris/recherche-donnees-glarus/","hash":"ea3a08925e5adcac60b7e6792e08e44eba7f0e39299cb283b996828a2b5faaca"}
 {"path":"fr/trouver-emploi-glaris/recherche-donnees-linthal/","hash":"d61095baeb07a9b2a8f6c655416c2ced42d614310af9ef3ecf1c18e4eec6e4bc"}
+{"path":"fr/trouver-emploi-glaris/recherche-employe-e-de-cuisine-80/","hash":"d449c6fe922a491bb72f0d9cf88d526265c5e118e55f332f82fb79407a104610"}
 {"path":"fr/trouver-emploi-glaris/recherche-expert-glarus/","hash":"e8ad074e1d7088aa1c2991a54fb25f34dc5c30a4406019a69c317663f4a13e39"}
 {"path":"fr/trouver-emploi-glaris/recherche-formation-d-infirmier-kantonsspital-uri/","hash":"278c47ecb972dda407eae15343077d10f6d6a0ae218aab70a194e08cefb5a5b3"}
 {"path":"fr/trouver-emploi-glaris/recherche-formation-glarus/","hash":"502c361a26c9e6575f395380aa753d9a5f700bc8b7134349252a1fc7b9a287fe"}
@@ -2544,7 +2545,7 @@
 {"path":"fr/trouver-emploi-glaris/recherche-jeunes-talents-de-direction-retail-1/","hash":"27c58f9a4cda014422655ad430fc3c74eae9f7d2d660b78f35f841dfaaaa23b2"}
 {"path":"fr/trouver-emploi-glaris/recherche-jeunes-talents-de-direction-retail-coop-genossenschaft/","hash":"b3623063dbaeb2a0b3f2232eecc3baa5d7ab098727cbb0a6c15d2d431a476ee2"}
 {"path":"fr/trouver-emploi-glaris/recherche-jeunes-talents-de-direction-retail/","hash":"0248203e3aa514c03112099bb92119cf28258ae55d301e581d30aacdd176688e"}
-{"path":"fr/trouver-emploi-glaris/recherche-jumbo-sierre/","hash":"23e230fa5914d7f191d64cba52a957027e41921733f42a6c48ace036a3ba2ba8"}
+{"path":"fr/trouver-emploi-glaris/recherche-jumbo-sierre/","hash":"894901aa8c95ce192a059358dbf53d82b6a8a45a43f54374ed7a2709bd4d3733"}
 {"path":"fr/trouver-emploi-glaris/recherche-kundenbetreuer-in-customer-center-postfinance/","hash":"338841ce7646fca6c7206fa2d22b8e4501b08c0b97a31a09513abc53b660f615"}
 {"path":"fr/trouver-emploi-glaris/recherche-kundenbetreuer-in-customer-center-salary-switzerland/","hash":"9b0a3ed765cfd146ba6e101261f9dc72dcee341fb1c58bece85377bf4946d8d4"}
 {"path":"fr/trouver-emploi-glaris/recherche-kundenbetreuer-in-customer-center/","hash":"7cc3c84ba0f8f1e7c8f3bce201fecd6415f93e8499395c0c29300d5911456caf"}
@@ -2585,4 +2586,4 @@
 {"path":"fr/trouver-emploi-glaris/recherche-travail-linthal/","hash":"d312238aeb275db4e16b922a54834da2f55935b380fb4adb6dada4009221adb8"}
 {"path":"fr/trouver-emploi-glaris/recherche-urgence-glarus/","hash":"6c6a3f5b574c365d6a2073c3ea5166e6ed98d707a3622bb6118919c1a1296ab8"}
 {"path":"fr/trouver-emploi-glaris/recherche-vente-glarus/","hash":"bf57a29ec67642661c0dd106386797a2ef2f2efdde890a5c2f7f4d258db08afa"}
-{"type":"footer","counts":{"total":2581,"byKind":{"active-job":79,"expired-soft-landing":2304,"legacy-slug-bridge":74,"previous-slugs-full-content":2,"cross-locale-reconciliation":0,"related-search-cluster":122,"related-search-sitemap":0,"cf-hot-404-bridge":0}},"jobsSeoEmitterFingerprint":{"active-job":"c1c7c220936228b0c871273358c629441f19d99e4b255af0875edc72706bbeb1","cross-locale-reconciliation":"e3d1a4eb9d613ffe9cf6f7e991eb1a1f9e6a784356e09f1e3a09a5c45358b962","expired-soft-landing":"46dbe0038547690680082bc8645de7f6ffe456b5f804279f45b6ea26ad312f55","legacy-slug-bridge":"c89e5ffecaf57479d6509cfb5edf0ffe6b7b55033752e1629569fd985a77b502","previous-slugs-full-content":"3bec90313919a7d09161d32ad7ff5ffdd01bda2d17e02be10074b4041feec855"},"renderFingerprint":{"active-job":"c1c7c220936228b0c871273358c629441f19d99e4b255af0875edc72706bbeb1","expired-soft-landing":"46dbe0038547690680082bc8645de7f6ffe456b5f804279f45b6ea26ad312f55","legacy-slug-bridge":"c89e5ffecaf57479d6509cfb5edf0ffe6b7b55033752e1629569fd985a77b502","previous-slugs-full-content":"3bec90313919a7d09161d32ad7ff5ffdd01bda2d17e02be10074b4041feec855","cross-locale-reconciliation":"e3d1a4eb9d613ffe9cf6f7e991eb1a1f9e6a784356e09f1e3a09a5c45358b962"}}
+{"type":"footer","counts":{"total":2582,"byKind":{"active-job":79,"expired-soft-landing":2304,"legacy-slug-bridge":74,"previous-slugs-full-content":2,"cross-locale-reconciliation":0,"related-search-cluster":123,"related-search-sitemap":0,"cf-hot-404-bridge":0}},"jobsSeoEmitterFingerprint":{"active-job":"89dc126dffab4f4e6072829303062908a3fe9e795fb0e30b98413981b7f89124","cross-locale-reconciliation":"7bf28c071cedefcb3864dd3460006fe5eaa470ef7020d3ff195e3fb12c57d822","expired-soft-landing":"0df4066b882f76372989342442bb00bef6e4f40f5e24b424b1021c4f6bc1a782","legacy-slug-bridge":"5dad5b1a41b531338d8576b4b99ccc81b497447d7312e2706d65364cd97bdf01","previous-slugs-full-content":"375c7c4318eb734f0f6d856828b40601e9c07fbc6a93270e03fc6207c2936cad"},"renderFingerprint":{"active-job":"89dc126dffab4f4e6072829303062908a3fe9e795fb0e30b98413981b7f89124","expired-soft-landing":"0df4066b882f76372989342442bb00bef6e4f40f5e24b424b1021c4f6bc1a782","legacy-slug-bridge":"5dad5b1a41b531338d8576b4b99ccc81b497447d7312e2706d65364cd97bdf01","previous-slugs-full-content":"375c7c4318eb734f0f6d856828b40601e9c07fbc6a93270e03fc6207c2936cad","cross-locale-reconciliation":"7bf28c071cedefcb3864dd3460006fe5eaa470ef7020d3ff195e3fb12c57d822"}}
